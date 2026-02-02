@@ -1,0 +1,50 @@
+﻿# Python
+.venv/
+*.pyc
+
+# Jupyter
+**/.ipynb_checkpoints/
+
+# OS / Editor
+
+Thumbs.db
+.vscode/
+
+# Data (keep placeholders)
+data/**
+!data/.gitkeep
+
+# Reports: keep report.md and figures folder placeholder
+reports/**
+!reports/report.md
+!reports/figures/
+!reports/figures/.gitkeep
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+*.so
+*.egg-info/
+
+# Virtualenv
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (local only)
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
